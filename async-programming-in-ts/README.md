@@ -4,7 +4,7 @@ This project is a companion for this [introduction to TypeScript](https://docs.g
 
 It contains code examples for JavaScript and TypeScript:
 
-- [quirks.js](src/quirks.js): a taste of JavaScript madness
+- [var.js](src/var.js) and [quirks.js](src/quirks.js): a taste of JavaScript madness
 - [mystery.js](src/mystery.js): a taste of JavaScript madness++
 - [typescript_basics.ts](src/typescript_basics.ts): an overview of TypeScript's main features
 - [readV1.ts](src/readV1.ts): reading a file byte-by-byte with blocking I/O
